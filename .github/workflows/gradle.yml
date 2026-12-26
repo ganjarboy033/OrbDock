@@ -31,12 +31,20 @@ jobs:
 
       - name: Build optimized APK
         env:
-          KSTOREFILE: ${{ secrets.KSTOREFILE }}
-          KSTOREPWD: ${{ secrets.KSTOREPWD }}
-          KEYALIAS: ${{ secrets.KEYALIAS }}
-          KEYPWD: ${{ secrets.KEYPWD }}
+          SECRET_KSTOREFILE: ${{ secrets.KSTOREFILE }}
+          SECRET_KSTOREPWD: ${{ secrets.KSTOREPWD }}
+          SECRET_KEYALIAS: ${{ secrets.KEYALIAS }}
+          SECRET_KEYPWD: ${{ secrets.KEYPWD }}
         run: |
-          if [ -n "$KSTOREFILE" ]; then
+          unset KSTOREFILE KSTOREPWD KEYALIAS KEYPWD
+          if [ ! -f debug.keystore ] && [ -f debug.keystore.base64 ]; then
+            base64 -d debug.keystore.base64 > debug.keystore
+          fi
+          if [ -n "$SECRET_KSTOREFILE" ] && [ -f "$SECRET_KSTOREFILE" ]; then
+            export KSTOREFILE="$SECRET_KSTOREFILE"
+            export KSTOREPWD="$SECRET_KSTOREPWD"
+            export KEYALIAS="$SECRET_KEYALIAS"
+            export KEYPWD="$SECRET_KEYPWD"
             ./gradlew assembleRelease --no-daemon --stacktrace
             ls -lh app/build/outputs/apk/release/*.apk
           else

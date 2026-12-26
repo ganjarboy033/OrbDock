@@ -1,0 +1,99 @@
+=== ALISAGIT BUILD LOG EXPORT (ERROR SAJA) ===
+Repositori : ganjarboy033/OrbDock
+Build      : OrbDock Build CI
+Job        : build
+Run ID     : #51975212234
+Total Baris: 449 | Error Terdeteksi: 20 | Warning: 3
+Diekspor   : 2026-12-26 23:28:27
+========================================================================
+
+L    3       2026-12-26T16:27:01.3922946Z Hosted Compute Agent
+L    4       2026-12-26T16:27:01.3923579Z Version: 20261207.648
+L    5       2026-12-26T16:27:01.3924442Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+L    6 [ERR] 2026-12-26T16:27:01.3925131Z Build Date: 2026-12-07T12:11:09Z
+L    7       2026-12-26T16:27:01.3925788Z Worker ID: {4ec34994-6513-427a-9018-cf8752734669}
+L    8       2026-12-26T16:27:01.3926435Z Region: centralus
+L    9       2026-12-26T16:27:01.3926955Z Cloud: Azure
+L   14       2026-12-26T16:27:01.3930572Z LTS
+L   15       2026-12-26T16:27:01.3931043Z ##[endgroup]
+L   16       2026-12-26T16:27:01.3931527Z ##[group]Runner Image
+L   17 [ERR] 2026-12-26T16:27:01.3932099Z Image: ubuntu-26.04
+L   18       2026-12-26T16:27:01.3932667Z Version: 20261214.36.1
+L   19 [ERR] 2026-12-26T16:27:01.3934487Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+L   20 [ERR] 2026-12-26T16:27:01.3935840Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+L   21       2026-12-26T16:27:01.3936736Z ##[endgroup]
+L   22       2026-12-26T16:27:01.3937808Z ##[group]GITHUB_TOKEN Permissions
+L   23       2026-12-26T16:27:01.3940065Z Contents: read
+L   24       2026-12-26T16:27:01.3940601Z Metadata: read
+L   25       2026-12-26T16:27:01.3941179Z Packages: read
+L   26       2026-12-26T16:27:01.3941673Z ##[endgroup]
+L   27 [ERR] 2026-12-26T16:27:01.3943982Z Secret source: Actions
+L   28 [ERR] 2026-12-26T16:27:01.3945007Z Cache mode: write
+L   29       2026-12-26T16:27:01.3946017Z Prepare workflow directory
+L   30       2026-12-26T16:27:01.4271847Z Prepare all required actions
+L   31       2026-12-26T16:27:01.4322198Z Getting action download info
+L   32       2026-12-26T16:27:01.7775361Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+L   33       2026-12-26T16:27:01.8560978Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+L   34       2026-12-26T16:27:02.3281300Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+L   35 [ERR] 2026-12-26T16:27:02.4883492Z Complete job name: build
+L   36       2026-12-26T16:27:02.5808954Z ##[group]Run actions/checkout@v4
+L   37       2026-12-26T16:27:02.5809866Z with:
+L   38       2026-12-26T16:27:02.5810365Z   repository: ganjarboy033/OrbDock
+L   41       2026-12-26T16:27:02.5815494Z   ssh-user: git
+L   42       2026-12-26T16:27:02.5816003Z   persist-credentials: true
+L   43       2026-12-26T16:27:02.5816549Z   clean: true
+L   44 [ERR] 2026-12-26T16:27:02.5817040Z   sparse-checkout-cone-mode: true
+L   45       2026-12-26T16:27:02.5817613Z   fetch-depth: 1
+L   46       2026-12-26T16:27:02.5818088Z   fetch-tags: false
+L   47       2026-12-26T16:27:02.5818569Z   show-progress: true
+L  110       2026-12-26T16:27:03.5095643Z with:
+L  111       2026-12-26T16:27:03.5096464Z   distribution: temurin
+L  112       2026-12-26T16:27:03.5097411Z   java-version: 21
+L  113 [ERR] 2026-12-26T16:27:03.5098290Z   cache: gradle
+L  114 [ERR] 2026-12-26T16:27:03.5099154Z   java-package: jdk
+L  115       2026-12-26T16:27:03.5100223Z   check-latest: false
+L  116       2026-12-26T16:27:03.5101141Z   server-id: github
+L  117 [ERR] 2026-12-26T16:27:03.5102057Z   server-username: GITHUB_ACTOR
+L  118       2026-12-26T16:27:03.5103129Z   server-password: GITHUB_TOKEN
+L  119       2026-12-26T16:27:03.5104379Z   overwrite-settings: true
+L  120       2026-12-26T16:27:03.5105385Z   job-status: success
+L  177       2026-12-26T16:27:11.7326545Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+L  178       2026-12-26T16:27:13.0310234Z Daemon will be stopped at the end of the build 
+L  179       2026-12-26T16:27:49.5315089Z 
+L  180 [ERR] 2026-12-26T16:27:49.5415480Z FAILURE: Build failed with an exception.
+L  181       2026-12-26T16:27:49.5430737Z 
+L  182       2026-12-26T16:27:49.5435204Z * Where:
+L  183 [ERR] 2026-12-26T16:27:49.5494740Z Build file '/home/runner/work/OrbDock/OrbDock/app/build.gradle' line: 80
+L  184       2026-12-26T16:27:49.5569458Z 
+L  185 [ERR] 2026-12-26T16:27:49.5570044Z * What went wrong:
+L  186       2026-12-26T16:27:49.5594590Z A problem occurred evaluating project ':app'.
+L  187       2026-12-26T16:27:49.5612560Z > path may not be null or empty string. path=''
+L  188       2026-12-26T16:27:49.5613232Z 
+L  191       2026-12-26T16:27:49.5615430Z > Run with --scan to get full insights.
+L  192       2026-12-26T16:27:49.5630738Z > Get more help at https://help.gradle.org.
+L  193       2026-12-26T16:27:49.5631423Z 
+L  194 [ERR] 2026-12-26T16:27:49.5650364Z * Exception is:
+L  195 [ERR] 2026-12-26T16:27:49.5676305Z org.gradle.api.GradleScriptException: A problem occurred evaluating project ':app'.
+L  196       2026-12-26T16:27:49.5692746Z 	at org.gradle.groovy.scripts.internal.DefaultScriptRunnerFactory$ScriptRunnerImpl.run(DefaultScriptRunnerFactory.java:93)
+L  197       2026-12-26T16:27:49.5725283Z 	at org.gradle.configuration.DefaultScriptPluginFactory$ScriptPluginImpl.lambda$apply$1(DefaultScriptPluginFactory.java:143)
+L  198       2026-12-26T16:27:49.5754865Z 	at org.gradle.configuration.ProjectScriptTarget.addConfiguration(ProjectScriptTarget.java:79)
+L  353       2026-12-26T16:27:49.6413429Z 	at org.gradle.launcher.daemon.server.DaemonStateCoordinator.lambda$runCommand$0(DaemonStateCoordinator.java:321)
+L  354       2026-12-26T16:27:49.6415048Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+L  355       2026-12-26T16:27:49.6416409Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+L  356 [ERR] 2026-12-26T16:27:49.6417662Z Caused by: java.lang.IllegalArgumentException: path may not be null or empty string. path=''
+L  357       2026-12-26T16:27:49.6419003Z 	at org.gradle.api.internal.file.AbstractBaseDirFileResolver.doResolve(AbstractBaseDirFileResolver.java:59)
+L  358       2026-12-26T16:27:49.6420567Z 	at org.gradle.api.internal.file.AbstractFileResolver.resolve(AbstractFileResolver.java:74)
+L  359       2026-12-26T16:27:49.6421818Z 	at org.gradle.api.internal.file.AbstractFileResolver.resolve(AbstractFileResolver.java:48)
+L  425       2026-12-26T16:27:49.6519212Z 	... 159 more
+L  426       2026-12-26T16:27:49.6519425Z 
+L  427       2026-12-26T16:27:49.6519436Z 
+L  428 [ERR] 2026-12-26T16:27:49.6519580Z BUILD FAILED in 44s
+L  429 [ERR] 2026-12-26T16:27:49.7485678Z ##[error]Process completed with exit code 1.
+L  430       2026-12-26T16:27:49.7606944Z Post job cleanup.
+L  431       2026-12-26T16:27:49.8948352Z (node:2508) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+L  432       2026-12-26T16:27:49.8949119Z (Use `node --trace-deprecation ...` to show where the warning was created)
+L  445       2026-12-26T16:27:50.1208168Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+L  446       2026-12-26T16:27:50.1280330Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+L  447       2026-12-26T16:27:50.1676839Z Cleaning up orphan processes
+L  448 [ERR] 2026-12-26T16:27:50.1976305Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+L  449       
