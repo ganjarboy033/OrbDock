@@ -52,3 +52,33 @@ Setelah semua prasyarat terpenuhi, pastikan *environment variable* `ANDROID_HOME
 
 ```bash
 ./gradlew assembleFreeDebug
+Setelah proses build selesai, file APK yang siap dipasang di perangkat Android dapat ditemukan di direktori:
+app/build/outputs/apk/free/debug
+​Menjalankan Pengujian (Unit Test)
+​OrbDock menggunakan Robolectric sebagai framework pengujian unit. Jalankan seluruh rangkaian tes dengan perintah:
+
+./gradlew testFreeDebug
+
+
+
+
+Untuk menghasilkan laporan code coverage menggunakan Jacoco (tersimpan di app/build/jacoco/jacocoHtml):
+
+
+
+./gradlew jacocoTestFreeDebugUnitTestReport
+
+
+
+
+Intent intent = new Intent("com.farmerbb.taskbar.APPLY_ICON_PACK");
+intent.putExtra("android.intent.extra.PACKAGE_NAME", "com.iconpack.name");
+startActivity(intent);
+
+
+
+(Catatan: Ubah action intent di atas jika package name aplikasi OrbDock sudah Anda ganti.)
+​Kontribusi
+​Pull request selalu terbuka! Silakan baca panduan kontribusi untuk informasi lebih lanjut.
+​Kredit & Lisensi
+​OrbDock dikembangkan berdasarkan proyek open source Taskbar di bawah lisensi Apache-2.0. Terima kasih kepada seluruh kontributor asli Taskbar, termasuk komunitas Android-x86 dan Bliss OS.
