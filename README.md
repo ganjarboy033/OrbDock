@@ -1,229 +1,221 @@
-<div align="center">
-  <img src="media/logo/1798302460890.jpg" width="150" alt="OrbDock Logo">
+<div align="center"><img src="media/logo/1798302460890.jpg" width="145" alt="OrbDock Logo"><h1>ORBDOCK</h1><p>
+<strong>FLOAT BEYOND LIMITS.</strong><br>
+A floating launcher that stays out of your way.
+</p><br><a href="https://github.com/ganjarboy033/OrbDock/releases">
+<img src="https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-22d3ee?style=for-the-badge&logo=android&logoColor=white" alt="Download">
+</a>
+<img src="https://img.shields.io/badge/ANDROID-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android">
+<img src="https://img.shields.io/badge/VERSION-6.2.2-a78bfa?style=for-the-badge" alt="Version">
+<img src="https://img.shields.io/badge/LICENSE-APACHE_2.0-64748b?style=for-the-badge" alt="License"><br><br>
 
-  <h1>ORBDOCK</h1>
-  <p><b>FLOAT BEYOND LIMITS.</b><br>A floating launcher that stays out of your way.</p>
+<img src="media/readme/demo.svg" width="100%" alt="OrbDock Animation"><br><br>
 
-  <p>
-    <img src="[https://img.shields.io/badge/ANDROID-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/ANDROID-5.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)" alt="Android 5.0+">
-    <img src="[https://img.shields.io/badge/VERSION-6.2.2-22d3ee?style=for-the-badge](https://img.shields.io/badge/VERSION-6.2.2-22d3ee?style=for-the-badge)" alt="Version 6.2.2">
-    <img src="[https://img.shields.io/badge/LICENSE-APACHE%202.0-a78bfa?style=for-the-badge](https://img.shields.io/badge/LICENSE-APACHE%202.0-a78bfa?style=for-the-badge)" alt="License Apache 2.0">
-  </p>
+<h3>◉ ONE ORB. INFINITE POSSIBILITIES.</h3><p>
+<a href="#-experience">EXPERIENCE</a> ·
+<a href="#-features">FEATURES</a> ·
+<a href="#-compatibility">COMPATIBILITY</a> ·
+<a href="#-build">BUILD</a>
+</p></div>---
 
-  <p>
-    <a href="[https://github.com/ganjarboy033/OrbDock/releases](https://github.com/ganjarboy033/OrbDock/releases)">
-      <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)⬇_DOWNLOAD-GET_ORBDOCK-22d3ee?style=for-the-badge" alt="Download OrbDock">
-    </a>
-    <a href="#-features">
-      <img src="[https://img.shields.io/badge/EXPLORE-FEATURES-a78bfa?style=for-the-badge](https://img.shields.io/badge/EXPLORE-FEATURES-a78bfa?style=for-the-badge)" alt="Explore Features">
-    </a>
-    <a href="#-build-from-source">
-      <img src="[https://img.shields.io/badge/BUILD-SOURCE-3DDC84?style=for-the-badge](https://img.shields.io/badge/BUILD-SOURCE-3DDC84?style=for-the-badge)" alt="Build from Source">
-    </a>
-  </p>
+<div align="center">◉ EXPERIENCE A DIFFERENT DIMENSION
 
-  <br>
-  <img src="media/readme/demo.svg" width="95%" alt="OrbDock animated demonstration">
-  <p><sub><b>ONE ORB. INFINITE POSSIBILITIES.</b></sub></p>
-</div>
+<i>Your screen. Your space. Your control.</i>
 
----
+</div>OrbDock transforms a simple floating bubble into a powerful interactive control center.
 
-<div align="center">
-  <h2>◉ THE NEW WAY TO INTERACT</h2>
-  <p><i>Your screen. Your space. Your control.</i></p>
-</div>
-
-OrbDock transforms a simple floating bubble into a powerful interactive control center.
-
-A minimal floating interface that expands into an intelligent capsule, giving you instant access to applications, shortcuts, system controls, and multitasking tools.
+A minimal floating interface that expands into an intelligent capsule, bringing applications, shortcuts, system controls, and multitasking tools together in one place.
 
 No complicated navigation. No unnecessary clutter. Just one touch away.
 
 ---
 
-## 🌀 The Orbital Experience
+🌀 EXPERIENCE
 
-<div align="center">
-  <img src="media/readme/demo.svg" width="90%" alt="OrbDock orbital animation">
-  <p><code>TAP</code> &nbsp; → &nbsp; <code>EXPAND</code> &nbsp; → &nbsp; <code>INTERACT</code> &nbsp; → &nbsp; <code>COLLAPSE</code></p>
-</div>
+<div align="center"><img src="media/readme/demo.svg" width="92%" alt="OrbDock Floating Experience"><br><table>
+<tr>
+<td align="center"><h3>◉</h3><b>TAP</b><br><sub>Expand the orb</sub></td>
+<td align="center"><h3>↔</h3><b>DRAG</b><br><sub>Move across screen</sub></td>
+<td align="center"><h3>↑</h3><b>SWIPE</b><br><sub>Open applications</sub></td>
+<td align="center"><h3>⇆</h3><b>SLIDE</b><br><sub>Adjust volume</sub></td>
+</tr>
+</table></div>---
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <b>◉ TAP</b><br><br>
-      Open the floating orb.
-    </td>
-    <td align="center" width="25%">
-      <b>↔ DRAG</b><br><br>
-      Move freely across the screen.
-    </td>
-    <td align="center" width="25%">
-      <b>↑ SWIPE</b><br><br>
-      Access your application drawer.
-    </td>
-    <td align="center" width="25%">
-      <b>⇆ SLIDE</b><br><br>
-      Adjust system volume.
-    </td>
-  </tr>
-</table>
+✨ FEATURES
 
----
+<div align="center"><h3>A SMALL ORB. A POWERFUL SYSTEM.</h3><sub>Everything you need, accessible from a single floating interface.</sub>
 
-## ✨ Features
+</div><table>
+<tr>
+<td width="50%" valign="top"><h3>🫧 Floating Orb</h3>- AssistiveTouch-inspired bubble.
+- Automatic capsule orientation.
+- Horizontal and vertical layouts.
+- Intelligent screen-edge snapping.
+- Customizable positioning.
 
-<div align="center">
-  <p><b>A SMALL ORB. A POWERFUL SYSTEM.</b></p>
-</div>
+</td>
+<td width="50%" valign="top"><h3>🚀 Smart Launcher</h3>- Application start menu.
+- Recent applications.
+- Pin favorite applications.
+- Hide unwanted applications.
+- Quick application access.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🫧 Floating Orb</h3>
-      <ul>
-        <li>AssistiveTouch-inspired bubble.</li>
-        <li>Automatic capsule orientation.</li>
-        <li>Horizontal and vertical layouts.</li>
-        <li>Intelligent screen-edge snapping.</li>
-        <li>Customizable positioning.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚀 Smart Launcher</h3>
-      <ul>
-        <li>Application start menu.</li>
-        <li>Recent applications.</li>
-        <li>Pin favorite applications.</li>
-        <li>Hide unwanted applications.</li>
-        <li>Quick application access.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🪟 Floating Windows</h3>
-      <ul>
-        <li>Floating application windows.</li>
-        <li>Multitasking experience.</li>
-        <li>Desktop mode support.</li>
-        <li>External display compatibility.</li>
-        <li>Android 7+ window support.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎛️ System Control</h3>
-      <ul>
-        <li>Flashlight control.</li>
-        <li>Screenshot shortcut.</li>
-        <li>Screen lock.</li>
-        <li>Volume adjustment.</li>
-        <li>Brightness adjustment.</li>
-        <li>Media controls.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧊 Visual Experience</h3>
-      <ul>
-        <li>Glass UI interface.</li>
-        <li>Smooth floating interactions.</li>
-        <li>Automatic hide functionality.</li>
-        <li>Position locking.</li>
-        <li>Power-saving mode.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 System Monitor</h3>
-      <ul>
-        <li>Battery information.</li>
-        <li>Real-time clock.</li>
-        <li>Internet speed.</li>
-        <li>RAM information.</li>
-        <li>Battery temperature.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>🪟 Floating Windows</h3>- Floating application windows.
+- Multitasking experience.
+- Desktop mode support.
+- External display compatibility.
+- Android 7+ window support.
 
-<div align="center">
-  <p><b>🌏 YOUR LANGUAGE, YOUR EXPERIENCE</b><br>
-  <code>INDONESIAN</code> &nbsp; <code>SUNDANESE</code> &nbsp; <code>ENGLISH</code></p>
-</div>
+</td>
+<td width="50%" valign="top"><h3>🎛️ System Control</h3>- Flashlight control.
+- Screenshot shortcut.
+- Screen lock.
+- Volume adjustment.
+- Brightness adjustment.
+- Media controls.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3>🧊 Visual Experience</h3>- Glass UI interface.
+- Smooth floating interactions.
+- Automatic hide functionality.
+- Position locking.
+- Power-saving mode.
+
+</td>
+<td width="50%" valign="top"><h3>📊 System Monitor</h3>- Battery information.
+- Real-time clock.
+- Internet speed.
+- RAM information.
+- Battery temperature.
+
+</td>
+</tr>
+</table><div align="center">🌏 GLOBAL EXPERIENCE
+
+<img src="https://img.shields.io/badge/INDONESIAN-AVAILABLE-22d3ee?style=flat-square">
+<img src="https://img.shields.io/badge/SUNDANESE-AVAILABLE-a78bfa?style=flat-square">
+<img src="https://img.shields.io/badge/ENGLISH-AVAILABLE-3DDC84?style=flat-square"></div>---
+
+🎨 INTERACTION DESIGN
+
+<div align="center">LESS INTERRUPTION. MORE INTERACTION.
+
+<img src="media/readme/demo.svg" width="88%" alt="OrbDock Interaction"></div>OrbDock follows one fundamental design philosophy:
+
+«Powerful functionality should never create a complicated interface.»
+
+Designed around five principles:
+
+Principle| Description
+Minimalism| Keep the interface clean and compact.
+Accessibility| Access important tools quickly.
+Adaptability| Adjust to different screen positions.
+Fluidity| Create smooth floating interactions.
+Efficiency| Respect screen space and system resources.
 
 ---
 
-## 🎨 Interaction Design
+⚙️ COMPATIBILITY
 
-OrbDock is designed around a simple principle:
+Feature| Android Support
+Floating Orb| 5.0+
+Floating Windows| 7.0+
+Desktop Mode| 10+
+External Display| Device-dependent
+Advanced System Commands| Some require ADB
 
-> **Powerful functionality should never create a complicated interface.**
-
-The interface focuses on:
-- Minimal floating elements.
-- Context-aware capsule positioning.
-- Quick access without leaving the current application.
-- Smooth and unobtrusive interactions.
-- A compact interface that respects screen space.
-
-<div align="center">
-  <img src="media/readme/demo.svg" width="85%" alt="Floating capsule interaction">
-  <p><i>Less interruption. More interaction.</i></p>
-</div>
+<sub>Feature availability depends on Android version, manufacturer implementation, device capabilities, and granted permissions.</sub>
 
 ---
 
-## ⚙️ Compatibility
-
-| Feature | Minimum Android |
-| :--- | :--- |
-| Floating Orb | Android 5.0+ |
-| Floating Windows | Android 7.0+ |
-| Desktop Mode | Android 10+ |
-| External Display | Device-dependent |
-| Advanced System Commands | Some require ADB |
-
-*Actual availability depends on Android version, manufacturer, device capabilities, and granted permissions.*
-
----
-
-## 🔐 Permissions & Access
+🔐 PERMISSIONS & ACCESS
 
 <details>
-<summary><b>View required permissions and explanations</b></summary>
+<summary><b>Explore permissions and their purposes</b></summary><br>Permission / Access| Purpose
+Display over other apps| Display the floating interface.
+Usage access| Retrieve recent application information.
+ADB commands| Enable certain advanced system operations.
 
-<br>
+OrbDock requests access according to the features being used.
 
-| Permission | Purpose |
-| :--- | :--- |
-| Display over other apps | Display the floating OrbDock interface |
-| Usage access | Retrieve recent application information |
-| ADB commands | Enable certain advanced system operations |
+</details>---
 
-*OrbDock requests permissions according to the features being used.*
+🛠️ BUILD
 
-</details>
+<div align="center">BUILD ORBDOCK FROM SOURCE
+
+<sub>Get the source code and build your own APK.</sub>
+
+</div>Requirements
+
+Component| Version
+JDK| 21
+Android SDK| 34
+Minimum Android| 5.0+
+Build System| Gradle
+
+01 — Clone Repository
+
+git clone https://github.com/ganjarboy033/OrbDock.git
+cd OrbDock
+
+02 — Build Debug APK
+
+./gradlew assembleDebug
+
+03 — Locate APK
+
+app/
+└── build/
+    └── outputs/
+        └── apk/
+            └── debug/
+                └── app-debug.apk
 
 ---
 
-## 🛠️ Build from Source
+📥 DOWNLOAD
 
-Want to build OrbDock yourself?
+<div align="center"><h2>READY TO FLOAT?</h2><p>Experience a different way to interact with Android.</p><br><a href="https://github.com/ganjarboy033/OrbDock/releases">
+<img src="https://img.shields.io/badge/⬇_GET_ORBDOCK-DOWNLOAD_NOW-22d3ee?style=for-the-badge&logo=android&logoColor=white" alt="Get OrbDock">
+</a><br><br>
 
-### Requirements
+<a href="https://github.com/ganjarboy033/OrbDock">
+<img src="https://img.shields.io/badge/EXPLORE-SOURCE_CODE-64748b?style=for-the-badge&logo=github" alt="Source Code">
+</a></div>---
 
-| Component | Version |
-| :--- | :--- |
-| JDK | 21 |
-| Android SDK | 34 |
-| Android | 5.0+ |
-| Build System | Gradle |
+❤️ CREDITS
 
-### Steps
+OrbDock is developed from Taskbar, originally created by Braden Farmer.
 
-1. **Clone Repository**
-   ```bash
-   git clone https://github.com/ganjarboy033/OrbDock.git
-   cd OrbDock
+Original project:
+
+<a href="https://github.com/farmerbb/Taskbar">github.com/farmerbb/Taskbar</a>
+
+Licensed under the Apache License 2.0.
+
+Please refer to:
+
+- "LICENSE"
+- "NOTICE"
+
+for licensing terms and attribution information.
+
+---
+
+<div align="center"><br><img src="media/logo/1798302460890.jpg" width="90" alt="OrbDock"><h2>ORBDOCK</h2><h3>FLOAT BEYOND LIMITS.</h3><i>Designed for freedom. Built for interaction.</i>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/DEVELOPED_BY-DEV_BAGJA-22d3ee?style=flat-square">
+<img src="https://img.shields.io/badge/ECOSYSTEM-KRUZENLAB-a78bfa?style=flat-square"><br><br>
+
+<sub>© 2026 OrbDock Project · Apache License 2.0</sub>
+
+<br><br>
+
+</div>
