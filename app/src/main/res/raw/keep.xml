@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@bool/tb_def_*,@integer/tb_def_*,@drawable/tb_*" />
