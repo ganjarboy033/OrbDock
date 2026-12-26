@@ -1,4 +1,4 @@
-https://github.com/ganjarboy033/OrbDock/blob/main/media/logo/1798302460890.jpg
+
 ![Logo OrbDock](https://github.com/ganjarboy033/OrbDock/blob/main/media/logo/1798302460890.jpg?raw=true)
 
 
