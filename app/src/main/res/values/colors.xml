@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2016 Braden Farmer
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<resources>
+    <color name="tb_colorPrimary">#0F1624</color> <!-- Obsidian Navy -->
+    <color name="tb_colorPrimaryDark">#090D16</color> <!-- Deep Midnight -->
+    <color name="tb_colorAccent">#38BDF8</color> <!-- Electric Sky Cyan -->
+
+    <color name="tb_text_color">#475569</color>
+    <color name="tb_text_color_dark">#CBD5E1</color>
+    <color name="tb_start_menu_background">#F8FAFC</color>
+    <color name="tb_start_menu_background_dark">#111827</color>
+    <color name="tb_main_activity_background">#EEF2F6</color>
+    <color name="tb_main_activity_background_dark">#090D16</color>
+    <color name="tb_settings_icon_color">#0F172A</color>
+    <color name="tb_settings_icon_color_dark">#E0F2FE</color>
+
+    <color name="tb_premium_accent">#38BDF8</color>
+    <color name="tb_premium_accent_secondary">#818CF8</color>
+    <color name="tb_premium_surface_glass">#D90E1422</color>
+    <color name="tb_premium_surface_elevated">#161F33</color>
+    <color name="tb_premium_border_subtle">#33FFFFFF</color>
+    <color name="tb_premium_border_glow">#6638BDF8</color>
+    <color name="tb_premium_text_primary">#F8FAFC</color>
+    <color name="tb_premium_text_secondary">#94A3B8</color>
+    <color name="tb_premium_orb_outer">#B80B1220</color>
+    <color name="tb_premium_orb_inner">#4D38BDF8</color>
+
+    <color name="tb_red">#EF4444</color>
+    <color name="tb_green">#22C55E</color>
+    <color name="tb_blue">#3B82F6</color>
+    <color name="tb_alpha">#80808080</color>
+
+    <color name="tb_launcher_adaptive_bg">#0F172A</color>
+    <color name="tb_freeform_mode_adaptive_bg">#0284C7</color>
+
+    <color name="tb_app_shortcut_bg">#F1F5F9</color>
+
+    <color name="tb_navbar_color_light">#F8FAFC</color>
+    <color name="tb_navbar_color_dark">#090D16</color>
+    <color name="tb_navbar_divider_color_light">#E2E8F0</color>
+    <color name="tb_navbar_divider_color_dark">#00000000</color>
+
+    <color name="tb_desktop_icon_text">#FFFFFF</color>
+    <color name="tb_desktop_icon_shadow">#000000</color>
+
+</resources>

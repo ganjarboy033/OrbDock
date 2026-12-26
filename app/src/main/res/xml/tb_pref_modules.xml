@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        android:key="cat_mod_core"
+        android:title="@string/tb_cat_mod_core">
+
+        <CheckBoxPreference
+            android:key="mod_nav_buttons"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_nav_buttons"
+            android:summary="@string/tb_pref_sum_mod_nav_buttons" />
+
+        <CheckBoxPreference
+            android:key="mod_pinned_dock"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_pinned_dock"
+            android:summary="@string/tb_pref_sum_mod_pinned_dock" />
+
+        <Preference
+            android:key="mod_pinned_count"
+            android:dependency="mod_pinned_dock"
+            android:title="@string/tb_pref_title_mod_pinned_count" />
+
+        <CheckBoxPreference
+            android:key="mod_quick_toggles"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_quick_toggles"
+            android:summary="@string/tb_pref_sum_mod_quick_toggles" />
+
+        <CheckBoxPreference
+            android:key="mod_clipboard_notes"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_clipboard_notes"
+            android:summary="@string/tb_pref_sum_mod_clipboard_notes" />
+
+        <Preference
+            android:key="open_mod_toggles"
+            android:icon="@drawable/tb_mod_torch"
+            android:title="@string/tb_pref_title_open_mod_toggles" />
+
+        <Preference
+            android:key="open_mod_clipboard"
+            android:icon="@drawable/tb_mod_clipboard"
+            android:title="@string/tb_pref_title_open_mod_clipboard" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="cat_mod_system"
+        android:title="@string/tb_cat_mod_system">
+
+        <CheckBoxPreference
+            android:key="mod_mini_sliders"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_mini_sliders"
+            android:summary="@string/tb_pref_sum_mod_mini_sliders" />
+
+        <CheckBoxPreference
+            android:key="mod_media_mini"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_media_mini"
+            android:summary="@string/tb_pref_sum_mod_media_mini" />
+
+        <CheckBoxPreference
+            android:key="mod_split_freeform"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_split_freeform"
+            android:summary="@string/tb_pref_sum_mod_split_freeform" />
+
+        <ListPreference
+            android:key="floating_orientation"
+            android:defaultValue="auto"
+            android:title="@string/tb_pref_title_floating_orientation"
+            android:entries="@array/tb_pref_floating_orientation_list"
+            android:entryValues="@array/tb_pref_floating_orientation_values" />
+
+        <CheckBoxPreference
+            android:key="mod_custom_action"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_custom_action"
+            android:summary="@string/tb_pref_sum_mod_custom_action" />
+
+        <ListPreference
+            android:key="mod_custom_action_type"
+            android:dependency="mod_custom_action"
+            android:defaultValue="bluetooth"
+            android:title="@string/tb_pref_title_mod_custom_action_type"
+            android:entries="@array/tb_pref_custom_action_list"
+            android:entryValues="@array/tb_pref_custom_action_values" />
+
+        <Preference
+            android:key="mod_custom_action_pkg"
+            android:dependency="mod_custom_action"
+            android:title="@string/tb_pref_title_mod_custom_action_pkg" />
+
+        <Preference
+            android:key="open_mod_sliders"
+            android:icon="@drawable/tb_mod_sliders"
+            android:title="@string/tb_pref_title_open_mod_sliders" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="cat_mod_monitor"
+        android:title="@string/tb_cat_mod_monitor">
+
+        <CheckBoxPreference
+            android:key="mod_sys_indicators"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_sys_indicators"
+            android:summary="@string/tb_pref_sum_mod_sys_indicators" />
+
+        <CheckBoxPreference
+            android:key="mod_debug_panel"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_debug_panel"
+            android:summary="@string/tb_pref_sum_mod_debug_panel" />
+
+        <Preference
+            android:key="open_mod_debug"
+            android:icon="@drawable/tb_mod_debug"
+            android:title="@string/tb_pref_title_open_mod_debug" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="cat_mod_display"
+        android:title="@string/tb_cat_mod_display">
+
+        <CheckBoxPreference
+            android:key="mod_glass_ui"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_glass_ui"
+            android:summary="@string/tb_pref_sum_mod_glass_ui" />
+
+        <Preference
+            android:key="mod_glass_opacity"
+            android:dependency="mod_glass_ui"
+            android:title="@string/tb_pref_title_mod_glass_opacity" />
+
+        <CheckBoxPreference
+            android:key="mod_smart_autohide"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_smart_autohide"
+            android:summary="@string/tb_pref_sum_mod_smart_autohide" />
+
+        <CheckBoxPreference
+            android:key="mod_gestures"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_gestures"
+            android:summary="@string/tb_pref_sum_mod_gestures" />
+
+        <CheckBoxPreference
+            android:key="mod_position_lock"
+            android:defaultValue="false"
+            android:title="@string/tb_pref_title_mod_position_lock"
+            android:summary="@string/tb_pref_sum_mod_position_lock" />
+
+        <CheckBoxPreference
+            android:key="mod_extreme_saver"
+            android:defaultValue="true"
+            android:title="@string/tb_pref_title_mod_extreme_saver"
+            android:summary="@string/tb_pref_sum_mod_extreme_saver" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tb_app_name">OrbDock</string>
+    <string name="tb_app_name_debug">OrbDock</string>
+
+    <string name="tb_taskbar_is_active">OrbDock aktip</string>
+    <string name="tb_click_to_open_settings">Ketok pikeun muka setélan</string>
+    <string name="tb_action_show">Témbongkeun OrbDock</string>
+    <string name="tb_action_hide">Sumputkeun OrbDock</string>
+    <string name="tb_action_show_alt">Témbongkeun</string>
+    <string name="tb_action_hide_alt">Sumputkeun</string>
+    <string name="tb_action_quit">Kaluar</string>
+    <string name="tb_action_grant_permission">Pasihan idin</string>
+    <string name="tb_action_open_settings">Buka Setélan</string>
+    <string name="tb_action_ok">OK</string>
+    <string name="tb_action_cancel">Batal</string>
+    <string name="tb_action_close">Tutup</string>
+    <string name="tb_action_reset">Reset</string>
+    <string name="tb_action_continue">Teruskeun</string>
+    <string name="tb_action_view">Tingali</string>
+    <string name="tb_action_no_thanks">Henteu, hatur nuhun</string>
+    <string name="tb_action_dont_show_again">Ulah témbongkeun deui</string>
+
+    <string name="tb_permission_dialog_title">Idin diperlukeun</string>
+    <string name="tb_permission_dialog_message">%s merlukeun idin pikeun némbongkeun di luhureun aplikasi séjén.\n\n</string>
+    <string name="tb_permission_dialog_instructions_phone">Pencét \"Pasihan idin\" terus aktipkeun \"Idinan témbong di luhur aplikasi séjén\".</string>
+    <string name="tb_permission_dialog_instructions_tv">Pencét \"Buka Setélan\", pilih \"Aksés aplikasi husus\", tuluy aktipkeun OrbDock.</string>
+
+    <string name="tb_pref_header_general">Setélan umum</string>
+    <string name="tb_pref_header_appearance">Pintonan</string>
+    <string name="tb_pref_header_recent_apps">Aplikasi anyar</string>
+    <string name="tb_pref_header_freeform">Mode jandéla bébas</string>
+    <string name="tb_pref_header_desktop_mode">Mode desktop</string>
+    <string name="tb_pref_header_advanced">Fitur lanjutan</string>
+    <string name="tb_pref_header_about">Ngeunaan OrbDock</string>
+
+    <string name="tb_pref_about_description">OrbDock: Peluncur Ngambang &amp; Studio Dua Basa\n\n&#169; %1$d OrbDock %2$s</string>
+    <string name="tb_pref_about_description_alt">OrbDock: Peluncur Ngambang &amp; Studio Dua Basa\n\n&#169; %1$d OrbDock</string>
+
+    <string name="tb_open_taskbar_settings">Buka OrbDock</string>
+    <string name="tb_start_taskbar">Mimitian/eureunkeun OrbDock</string>
+    <string name="tb_quit_taskbar">Kaluar</string>
+    <string name="tb_settings">Setélan</string>
+    <string name="tb_powered_by_taskbar">Dirojong ku OrbDock</string>
+    <string name="tb_loading_apps">Ngamuat aplikasi&#8230;</string>
+    <string name="tb_app_info">Info aplikasi</string>
+    <string name="tb_uninstall">Pupus aplikasi</string>
+    <string name="tb_pin_app">Pasang</string>
+    <string name="tb_unpin_app">Cabut</string>
+    <string name="tb_block_app">Blokir</string>
+    <string name="tb_unblock_app">Buka blokir</string>
+    <string name="tb_button_back">Balik</string>
+    <string name="tb_button_home">Utama</string>
+    <string name="tb_button_recents">Anyar</string>
+    <string name="tb_on">Aktip</string>
+    <string name="tb_off">Pareum</string>
+    <string name="tb_are_you_sure">Naha anjeun yakin?</string>
+    <string name="tb_icon_pack_none">Teu aya</string>
+    <string name="tb_see_whats_new">Tingali pembaruan anyar OrbDock</string>
+
+    <string name="tb_pref_title_assistive_mode">Gelembung AssistiveTouch ngambang</string>
+    <string name="tb_pref_description_assistive_mode">Bola ngambang nu muter &amp; manjang jadi kapsul aplikasi jeung aksi gancang</string>
+    <string name="tb_pref_title_assistive_direction">Arah manjang kapsul</string>
+    <string-array name="tb_pref_assistive_direction_list">
+        <item>Otomatis (luyu sisi layar)</item>
+        <item>Lempeng (Horizontal)</item>
+        <item>Nangtung (Vertical)</item>
+    </string-array>
+    <string name="tb_pref_title_assistive_spin">Animasi muter &amp; ngéntép</string>
+    <string name="tb_pref_description_assistive_spin">Puter bola inti jeung tebar ikon aplikasi kalayan lemes mun dipencét</string>
+
+    <string name="tb_pref_title_app_language">Basa aplikasi (Indo / Sunda / Inggris)</string>
+    <string name="tb_pref_summary_app_language">Pilih Indonesia, Sunda, atawa Inggris (kalayan opsi sub-téks Inggris leutik)</string>
+    <string-array name="tb_pref_language_list">
+        <item>Basa Indonesia</item>
+        <item>Indonesia + Sub-Inggris (Kecap)</item>
+        <item>Basa Sunda</item>
+        <item>Sunda + Sub-Inggris (Kecap)</item>
+        <item>Basa Inggris (English)</item>
+    </string-array>
+
+    <string name="tb_studio_badge">ORBDOCK • SUNDA</string>
+    <string name="tb_studio_title">Bola Ngambang</string>
+    <string name="tb_studio_hint">Ketok bola pikeun muter &amp; manjang</string>
+    <string name="tb_studio_hint_expanded">Ketok deui pikeun ngalipet</string>
+    <string name="tb_studio_mode_assistive">Ngalayang</string>
+    <string name="tb_studio_mode_dock">Bilah</string>
+    <string name="tb_studio_dir_auto">Otomatis</string>
+    <string name="tb_studio_dir_horizontal">Lempeng</string>
+    <string name="tb_studio_dir_vertical">Nangtung</string>
+    <string name="tb_studio_status_active">AKTIP</string>
+    <string name="tb_studio_status_ready">SIAP</string>
+    <string name="tb_cd_assistive_orb">Tombol aplikasi ngambang, ketok pikeun manjangkeun atawa gésér pikeun mindahkeun</string>
+    <string name="tb_cd_all_apps">Sadaya aplikasi</string>
+    <string name="tb_cd_home">Layar utama</string>
+    <string name="tb_cd_back">Balik</string>
+    <string name="tb_cd_recents">Aplikasi anyar</string>
+    <string name="tb_cd_notifications">Béwara</string>
+    <string name="tb_cd_dashboard">Dasbor widget</string>
+    <string name="tb_cd_settings">Setélan OrbDock</string>
+    <string name="tb_cd_lang_id_en">Pilih basa Indonesia</string>
+    <string name="tb_cd_lang_su_en">Pilih basa Sunda</string>
+    <string name="tb_cd_lang_en">Pilih basa Inggris</string>
+    <string name="tb_cd_sub_en">Aktipkeun atawa pareuman sub-téks kecap Inggris leutik</string>
+    <string name="tb_cd_vocab_chip">Kartu kecap diajar basa, ketok pikeun kecap salajengna</string>
+    <string name="tb_pref_title_font_sizes">Ukuran sadaya aksara (misah)</string>
+    <string name="tb_pref_summary_font_sizes">Atur ukuran judul, sub-téks Inggris, menu, tombol, kecap &amp; label aplikasi masing-masing</string>
+    <string name="tb_cd_font_sizes">Atur masing-masing ukuran aksara</string>
+
+    <string name="tb_pref_header_modules">Fitur modular</string>
+    <string name="tb_cat_mod_core">Navigasi &amp; pintasan gancang (Core)</string>
+    <string name="tb_cat_mod_system">Kontrol sistem &amp; multitasking</string>
+    <string name="tb_cat_mod_monitor">Indikator &amp; monitoring</string>
+    <string name="tb_cat_mod_display">Pintonan, gestur &amp; hémat daya</string>
+
+    <string name="tb_pref_title_mod_nav_buttons">Tombol navigasi virtual</string>
+    <string name="tb_pref_sum_mod_nav_buttons">Balik, Utama, jeung Anyar pikeun pamakéan hiji leungeun</string>
+    <string name="tb_pref_title_mod_pinned_dock">Pin aplikasi favorit (App Dock)</string>
+    <string name="tb_pref_sum_mod_pinned_dock">Slot 3–5 aplikasi pilihan sangkan pindah gancang</string>
+    <string name="tb_pref_title_mod_pinned_count">Jumlah slot aplikasi favorit</string>
+    <string name="tb_pref_title_mod_quick_toggles">Kontrol gancang (Quick Toggles)</string>
+    <string name="tb_pref_sum_mod_quick_toggles">Hiji ketok Senter, Screenshot, Konci Layar &amp; Mode Jempling</string>
+    <string name="tb_pref_title_mod_clipboard_notes">Pindah clipboard / catetan gancang</string>
+    <string name="tb_pref_sum_mod_clipboard_notes">Pop-up mini simpen catetan &amp; riwayat copy-paste</string>
+
+    <string name="tb_pref_title_mod_mini_sliders">Pangatur volume &amp; caang layar</string>
+    <string name="tb_pref_sum_mod_mini_sliders">Slider ngalayang leutik nu muncul mun diketok</string>
+    <string name="tb_pref_title_mod_media_mini">Indikator media mini (Now Playing)</string>
+    <string name="tb_pref_sum_mod_media_mini">Kontrol Play/Pause &amp; Next leutik mun aya sora muter</string>
+    <string name="tb_pref_title_mod_split_freeform">Pintasan split-screen &amp; jandéla bébas</string>
+    <string name="tb_pref_sum_mod_split_freeform">Tombol meulah layar atawa buka aplikasi ngambang</string>
+    <string name="tb_pref_title_mod_custom_action">Trigger otomatisasi (Custom Action)</string>
+    <string name="tb_pref_sum_mod_custom_action">Slot tombol pikeun aplikasi, Bluetooth, Wi-Fi, atawa toggle</string>
+    <string name="tb_pref_title_mod_custom_action_type">Jenis aksi husus</string>
+    <string name="tb_pref_title_mod_custom_action_pkg">Aplikasi targét aksi husus</string>
+    <string-array name="tb_pref_custom_action_list">
+        <item>Setélan Bluetooth</item>
+        <item>Setélan Wi-Fi</item>
+        <item>Hurungkeun/Pareuman Senter</item>
+        <item>Mode Jempling / DND</item>
+        <item>Setélan Sistem</item>
+        <item>Buka Aplikasi Pilihan</item>
+    </string-array>
+    <string-array name="tb_pref_pinned_count_list">
+        <item>3 aplikasi</item>
+        <item>4 aplikasi</item>
+        <item>5 aplikasi</item>
+    </string-array>
+
+    <string name="tb_pref_title_mod_sys_indicators">Indikator sistem hampang</string>
+    <string name="tb_pref_sum_mod_sys_indicators">Perséntase batré, jam &amp; kecepatan internét real-time</string>
+    <string name="tb_pref_title_mod_debug_panel">Panel debug mini</string>
+    <string name="tb_pref_sum_mod_debug_panel">Pantau RAM, suhu batré &amp; status service real-time</string>
+
+    <string name="tb_pref_title_mod_glass_ui">Gaya Glass UI / transparansi adaptif</string>
+    <string name="tb_pref_sum_mod_glass_ui">Opacity &amp; kaca poék nu nyaluyukeun layar</string>
+    <string name="tb_pref_title_mod_glass_opacity">Tingkat opacity kaca</string>
+    <string name="tb_pref_title_mod_smart_autohide">Mode auto-hide / transparansi pinter</string>
+    <string name="tb_pref_sum_mod_smart_autohide">Ipis otomatis mun layar mendatar / fullscreen</string>
+    <string name="tb_pref_title_mod_gestures">Gestur gésér di orb</string>
+    <string name="tb_pref_sum_mod_gestures">Gésér luhur buka app drawer; gésér kénca/katuhu volume</string>
+    <string name="tb_pref_title_mod_position_lock">Konci posisi (Position Lock)</string>
+    <string name="tb_pref_sum_mod_position_lock">Konci posisi supaya teu kagésér mun ngetik atawa maén</string>
+    <string name="tb_pref_title_mod_extreme_saver">Mode hémat daya ékstrim</string>
+    <string name="tb_pref_sum_mod_extreme_saver">Pareuman indikator &amp; animasi mun batré di handap 20%</string>
+
+    <string name="tb_pref_title_open_mod_toggles">Buka pop-up kontrol gancang</string>
+    <string name="tb_pref_title_open_mod_sliders">Buka pop-up volume &amp; caang</string>
+    <string name="tb_pref_title_open_mod_clipboard">Buka pop-up clipboard &amp; catetan</string>
+    <string name="tb_pref_title_open_mod_debug">Buka panel debug mini</string>
+
+    <string name="tb_window_size_portrait_compact">Potrét leutik (9:16)</string>
+    <string name="tb_window_size_portrait_large">Potrét gedé (9:15)</string>
+    <string name="tb_window_size_landscape_compact">Lanskap leutik (16:9)</string>
+    <string name="tb_window_size_landscape_large">Lanskap gedé (16:10)</string>
+    <string name="tb_pref_title_floating_orientation">Oriéntasi jandéla ngambang</string>
+    <string name="tb_pref_sum_floating_orientation">Paksa aplikasi ngambang jadi Potrét atawa Lanskap tanpa nuturkeun rotasi HP</string>
+    <string-array name="tb_pref_floating_orientation_list">
+        <item>Otomatis (luyu aplikasi)</item>
+        <item>Salawasna Potrét (Portrait)</item>
+        <item>Salawasna Lanskap (Landscape)</item>
+    </string-array>
+    <string-array name="tb_pref_theme_list">
+        <item>Caang</item>
+        <item>Poék</item>
+    </string-array>
+    <string name="tb_pref_title_theme">Téma</string>
+    <string name="tb_window_size_standard">Standar</string>
+    <string name="tb_window_size_fullscreen">Layar pinuh</string>
+    <string name="tb_window_size_phone_size">Ukuran HP</string>
+    <string name="tb_window_size_large">Gedé</string>
+    <string name="tb_window_size_half_left_alt">Satengah layar (kénca/luhur)</string>
+    <string name="tb_window_size_half_right_alt">Satengah layar (katuhu/handap)</string>
+    <string name="tb_show_window_sizes">Jandéla anyar&#8230;</string>
+    <string name="tb_freeform_help_dialog_title">Pituduh &amp; bantuan</string>
+    <string name="tb_reset_colors">Balikkeun kelir</string>
+</resources>
