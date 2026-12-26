@@ -1,0 +1,121 @@
+=== ALISAGIT BUILD LOG EXPORT (ERROR SAJA) ===
+Repositori : ganjarboy033/OrbDock
+Build      : OrbDock Build CI
+Job        : build
+Run ID     : #51978095617
+Total Baris: 424 | Error Terdeteksi: 24 | Warning: 3
+Diekspor   : 2026-12-26 23:55:06
+========================================================================
+
+L    3       2026-12-26T16:50:56.4774182Z Hosted Compute Agent
+L    4       2026-12-26T16:50:56.4775236Z Version: 20261207.648
+L    5       2026-12-26T16:50:56.4776216Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+L    6 [ERR] 2026-12-26T16:50:56.4777455Z Build Date: 2026-12-07T12:11:09Z
+L    7       2026-12-26T16:50:56.4778559Z Worker ID: {d8567d84-1bfa-45ea-9ebc-7086ab35c407}
+L    8       2026-12-26T16:50:56.4779734Z Region: eastus
+L    9       2026-12-26T16:50:56.4780653Z Cloud: Azure
+L   14       2026-12-26T16:50:56.4786829Z LTS
+L   15       2026-12-26T16:50:56.4788084Z ##[endgroup]
+L   16       2026-12-26T16:50:56.4789069Z ##[group]Runner Image
+L   17 [ERR] 2026-12-26T16:50:56.4790011Z Image: ubuntu-26.04
+L   18       2026-12-26T16:50:56.4790968Z Version: 20261214.36.1
+L   19 [ERR] 2026-12-26T16:50:56.4793249Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+L   20 [ERR] 2026-12-26T16:50:56.4795915Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+L   21       2026-12-26T16:50:56.4797537Z ##[endgroup]
+L   22       2026-12-26T16:50:56.4799443Z ##[group]GITHUB_TOKEN Permissions
+L   23       2026-12-26T16:50:56.4802782Z Contents: read
+L   24       2026-12-26T16:50:56.4803709Z Metadata: read
+L   25       2026-12-26T16:50:56.4804670Z Packages: read
+L   26       2026-12-26T16:50:56.4805545Z ##[endgroup]
+L   27 [ERR] 2026-12-26T16:50:56.4808766Z Secret source: Actions
+L   28 [ERR] 2026-12-26T16:50:56.4810114Z Cache mode: write
+L   29       2026-12-26T16:50:56.4811522Z Prepare workflow directory
+L   30       2026-12-26T16:50:56.5285197Z Prepare all required actions
+L   31       2026-12-26T16:50:56.5357269Z Getting action download info
+L   32       2026-12-26T16:50:56.7977038Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+L   33       2026-12-26T16:50:56.8990655Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+L   34       2026-12-26T16:50:57.0735611Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+L   35 [ERR] 2026-12-26T16:50:57.2289127Z Complete job name: build
+L   36       2026-12-26T16:50:57.3299777Z ##[group]Run actions/checkout@v4
+L   37       2026-12-26T16:50:57.3300541Z with:
+L   38       2026-12-26T16:50:57.3300940Z   repository: ganjarboy033/OrbDock
+L   41       2026-12-26T16:50:57.3305565Z   ssh-user: git
+L   42       2026-12-26T16:50:57.3305966Z   persist-credentials: true
+L   43       2026-12-26T16:50:57.3306401Z   clean: true
+L   44 [ERR] 2026-12-26T16:50:57.3306804Z   sparse-checkout-cone-mode: true
+L   45       2026-12-26T16:50:57.3307261Z   fetch-depth: 1
+L   46       2026-12-26T16:50:57.3307640Z   fetch-tags: false
+L   47       2026-12-26T16:50:57.3308028Z   show-progress: true
+L  110       2026-12-26T16:50:58.0339958Z with:
+L  111       2026-12-26T16:50:58.0340351Z   distribution: temurin
+L  112       2026-12-26T16:50:58.0340801Z   java-version: 21
+L  113 [ERR] 2026-12-26T16:50:58.0341210Z   cache: gradle
+L  114 [ERR] 2026-12-26T16:50:58.0341830Z   java-package: jdk
+L  115       2026-12-26T16:50:58.0342432Z   check-latest: false
+L  116       2026-12-26T16:50:58.0342865Z   server-id: github
+L  117 [ERR] 2026-12-26T16:50:58.0343313Z   server-username: GITHUB_ACTOR
+L  118       2026-12-26T16:50:58.0343820Z   server-password: GITHUB_TOKEN
+L  119       2026-12-26T16:50:58.0344315Z   overwrite-settings: true
+L  120       2026-12-26T16:50:58.0344785Z   job-status: success
+L  214       2026-12-26T16:52:13.3742829Z > Task :app:l8DexDesugarLibDebug
+L  215       2026-12-26T16:52:25.3745707Z > Task :app:mergeExtDexDebug
+L  216       2026-12-26T16:52:28.3738558Z > Task :app:compileDebugKotlin NO-SOURCE
+L  217 [ERR] 2026-12-26T16:52:36.0756437Z Note: Some input files use or override a deprecated API.
+L  218       2026-12-26T16:52:36.0756916Z 
+L  219 [ERR] 2026-12-26T16:52:36.0777844Z Note: Recompile with -Xlint:deprecation for details.
+L  220       2026-12-26T16:52:36.0778587Z > Task :app:compileDebugJavaWithJavac
+L  221       2026-12-26T16:52:40.4744176Z 
+L  222       2026-12-26T16:52:40.4782953Z > Task :app:dexBuilderDebug
+L  229       2026-12-26T16:52:41.2751028Z > Task :app:validateSigningDebug FAILED
+L  230       2026-12-26T16:52:41.2751936Z > Task :app:mergeProjectDexDebug
+L  231       2026-12-26T16:52:41.4758530Z 
+L  232 [ERR] 2026-12-26T16:52:41.4779650Z FAILURE: Build failed with an exception.
+L  233       2026-12-26T16:52:41.4798342Z 
+L  234       2026-12-26T16:52:41.4798752Z > Task :app:mergeDebugJavaResource
+L  235 [ERR] 2026-12-26T16:52:41.4822403Z * What went wrong:
+L  236 [ERR] 2026-12-26T16:52:41.4838295Z Execution failed for task ':app:validateSigningDebug'.
+L  237       2026-12-26T16:52:41.4842933Z 31 actionable tasks: 31 executed
+L  238       2026-12-26T16:52:41.4862838Z > Keystore file '/home/runner/work/OrbDock/OrbDock/debug.keystore' not found for signing config 'debugConfig'.
+L  239       2026-12-26T16:52:41.4892063Z 
+L  242       2026-12-26T16:52:41.4953300Z > Run with --scan to get full insights.
+L  243       2026-12-26T16:52:41.4982568Z > Get more help at https://help.gradle.org.
+L  244       2026-12-26T16:52:41.5011919Z 
+L  245 [ERR] 2026-12-26T16:52:41.5042137Z * Exception is:
+L  246 [ERR] 2026-12-26T16:52:41.5045487Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:validateSigningDebug'.
+L  247       2026-12-26T16:52:41.5073056Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+L  248       2026-12-26T16:52:41.5102480Z 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:293)
+L  249       2026-12-26T16:52:41.5112962Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+L  252       2026-12-26T16:52:41.5192958Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+L  253       2026-12-26T16:52:41.5199015Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+L  254       2026-12-26T16:52:41.5232819Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+L  255 [ERR] 2026-12-26T16:52:41.5252044Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+L  256       2026-12-26T16:52:41.5282682Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+L  257       2026-12-26T16:52:41.5292651Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+L  258       2026-12-26T16:52:41.5322713Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+L  275       2026-12-26T16:52:41.5472949Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+L  276       2026-12-26T16:52:41.5474324Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+L  277       2026-12-26T16:52:41.5475695Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+L  278 [ERR] 2026-12-26T16:52:41.5477429Z Caused by: org.gradle.api.InvalidUserDataException: Keystore file '/home/runner/work/OrbDock/OrbDock/debug.keystore' not found for signing config 'debugConfig'.
+L  279       2026-12-26T16:52:41.5479170Z 	at com.android.build.gradle.internal.tasks.ValidateSigningTask.doTaskAction(ValidateSigningTask.kt:93)
+L  280       2026-12-26T16:52:41.5480790Z 	at com.android.build.gradle.internal.tasks.NonIncrementalTask$taskAction$$inlined$recordTaskAction$1.invoke(BaseTask.kt:66)
+L  281       2026-12-26T16:52:41.5482959Z 	at com.android.build.gradle.internal.tasks.Blocks.recordSpan(Blocks.java:51)
+L  375       2026-12-26T16:52:41.5670251Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+L  376       2026-12-26T16:52:41.5671951Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+L  377       2026-12-26T16:52:41.5673312Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+L  378 [ERR] 2026-12-26T16:52:41.5674597Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+L  379       2026-12-26T16:52:41.5675946Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+L  380       2026-12-26T16:52:41.5677268Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+L  381       2026-12-26T16:52:41.5678705Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+L  400       2026-12-26T16:52:41.5710711Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+L  401       2026-12-26T16:52:41.5711497Z 
+L  402       2026-12-26T16:52:41.5711508Z 
+L  403 [ERR] 2026-12-26T16:52:41.5711769Z BUILD FAILED in 1m 42s
+L  404 [ERR] 2026-12-26T16:52:41.7798737Z ##[error]Process completed with exit code 1.
+L  405       2026-12-26T16:52:41.7932447Z Post job cleanup.
+L  406       2026-12-26T16:52:41.9259028Z (node:2649) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+L  407       2026-12-26T16:52:41.9259731Z (Use `node --trace-deprecation ...` to show where the warning was created)
+L  420       2026-12-26T16:52:42.1576635Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+L  421       2026-12-26T16:52:42.1626422Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+L  422       2026-12-26T16:52:42.2007847Z Cleaning up orphan processes
+L  423 [ERR] 2026-12-26T16:52:42.2353698Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+L  424       
