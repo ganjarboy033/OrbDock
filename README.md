@@ -1,4 +1,6 @@
 https://github.com/ganjarboy033/OrbDock/blob/main/media/logo/1798302460890.jpg
+![Logo OrbDock](https://github.com/ganjarboy033/OrbDock/blob/main/media/logo/1798302460890.jpg?raw=true)
+
 
 **OrbDock** menghadirkan menu *start* dan baki aplikasi terbaru (*recent apps tray*) di atas layar yang dapat diakses kapan saja—meningkatkan produktivitas dan mengubah tablet atau ponsel Android Anda menjadi mesin *multitasking* sejati!
 
