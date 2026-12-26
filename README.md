@@ -1,4 +1,5 @@
-<div align="center"><img src="media/logo/1798302460890.jpg" width="150" alt="OrbDock Logo">ORBDOCK
+<div align="center"><img src="media/logo/1798302460890.jpg" width="150" alt="OrbDock Logo">
+ORBDOCK
 
 FLOAT BEYOND LIMITS.
 
